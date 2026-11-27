@@ -133,7 +133,7 @@ const projects: Project[] = [
     detail:
       "Proposta de redesign para o aplicativo PicPay voltada a simplificar fluxos do dia a dia, aprimorar a hierarquia visual e tornar a navegação entre pagamentos, carteira e serviços mais limpa e acessível.",
     visual: "picpay",
-    image: "/picpay.png",
+    image: "/picpay.jpg",
     mark: "PicPay\nRedesign",
     link: "#",
     label: "Ver projeto",
