@@ -272,7 +272,6 @@ export function Portfolio() {
       <header className="site-nav">
         <nav className="nav-inner" aria-label="Navegação principal">
           <a className="brand" href="#inicio">
-            <span className="brand-mark">E.</span>
             <span>Eduarda Escócio</span>
           </a>
 
