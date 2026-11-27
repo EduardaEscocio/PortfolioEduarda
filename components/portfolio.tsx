@@ -371,11 +371,8 @@ export function Portfolio() {
             <div className="portrait-frame">
               <div className="portrait-sun" />
               <div className="portrait-inner">
-                <div className="portrait-lines" />
-                <div className="portrait-initials">
-                  E<span>.</span>
-                </div>
-                <div className="portrait-caption">Madu · Fortaleza, CE</div>
+                <img src="/public/eduarda.jpg" alt="Eduarda" />
+                <div className="portrait-caption">Madu · Limoeiro do Norte, CE</div>
               </div>
               <span className="portrait-star">✳</span>
               <span className="portrait-note">curiosa por natureza</span>
