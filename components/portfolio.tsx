@@ -19,6 +19,7 @@ type Project = {
   detail: string
   visual: string
   mark: string
+  image?: string
   link: string
   label: string
   secondaryLink?: string
@@ -48,6 +49,7 @@ const projects: Project[] = [
     detail:
       "Um espaço digital acolhedor para apresentar as iniciativas do projeto e aproximar meninas da tecnologia. A arquitetura organiza eventos, mentorias e conteúdos para que cada pessoa encontre seu próximo passo.",
     visual: "girls",
+    image: "/mdv.png",
     mark: "MENINAS\nDIGITAIS",
     link: "https://meninasdigitaisdovale.com.br/",
     label: "Abrir projeto",
@@ -132,6 +134,21 @@ const projects: Project[] = [
     secondaryLink: "https://canva.link/diretrizes-da-marca-meu-amigo-perro",
     secondaryLabel: "Manual de marca",
   },
+   {
+    name: "@meuamigoperro",
+    tags: ["Marketing Instagram"],
+    category: "Marketing Instagram",
+    description:
+      "Campanhas visuais e identidade de posts para o projeto de bem-estar animal 'Ajude um perrito'.",
+    detail:
+      "Campanhas e identidade de posts para promover bem-estar animal e incentivar o cuidado. Uma comunicação calorosa que aproxima a causa de quem pode fazer a diferença.",
+    visual: "perro",
+    mark: "ajude um\nperrito",
+    link: "https://www.instagram.com/meuamigoperro/",
+    label: "Ver no Instagram",
+    secondaryLink: "https://canva.link/diretrizes-da-marca-meu-amigo-perro",
+    secondaryLabel: "Manual de marca",
+  },
 ]
 
 const filters = ["Todos", "Site", "App / Mobile", "Redesign", "Marketing Instagram"]
@@ -159,6 +176,18 @@ const visualSymbols: Record<string, string> = {
 }
 
 function ProjectArtwork({ project, large = false }: { project: Project; large?: boolean }) {
+   if (project.image) {
+    return (
+      <div className={`project-art ${large ? "art-large" : ""}`}>
+        <img
+          src={"/mdv.png"}
+          alt={`Capa do projeto ${Meninas Digitais do Vale}`}
+          className="h-full w-full object-cover"
+        />
+      </div>
+    )
+  }
+
   const projectIndex = String(projects.indexOf(project) + 1).padStart(2, "0")
 
   return (
