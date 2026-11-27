@@ -63,6 +63,7 @@ const projects: Project[] = [
     detail:
       "Uma interface para a semana acadêmica que centraliza programação, palestrantes e inscrições. O visual combina energia universitária com navegação objetiva para acompanhar a agenda sem perder nenhum momento.",
     visual: "sescomp",
+    image: "/sescomp.png",
     mark: "SESCOMP\n2025",
     link: "https://sescomp.com.br/2025/",
     label: "Abrir projeto",
@@ -89,6 +90,7 @@ const projects: Project[] = [
     detail:
       "Exploração de direção de arte para uma marca fictícia de champagne. Tipografia expressiva, composição editorial e uma experiência responsiva dão forma a uma presença digital sofisticada.",
     visual: "champ",
+    image: "/champ.png",
     mark: "CHAMPAGNETRÉ\nMAISON · 1987",
     link: "https://pitch-mosaic-16554680.figma.site",
     label: "Protótipo vivo",
@@ -102,21 +104,9 @@ const projects: Project[] = [
     detail:
       "Conteúdo visual e estratégia de comunicação para fortalecer a presença da Monere nas redes. A linguagem combina proximidade, consistência e clareza para conversar com sua comunidade.",
     visual: "monere",
+    image: "/monere.png",
     mark: "monere\npec",
     link: "https://www.instagram.com/monere.pec/",
-    label: "Ver no Instagram",
-  },
-  {
-    name: "@oraculosia",
-    tags: ["Marketing Instagram"],
-    category: "Marketing Instagram",
-    description:
-      "Design de peças e comunicação digital voltada para inovação e inteligência artificial no Instagram.",
-    detail:
-      "Sistema de peças e comunicação digital para traduzir inteligência artificial e inovação em conteúdos acessíveis, com presença visual reconhecível e tom próximo.",
-    visual: "oraculos",
-    mark: "oráculos\nIA",
-    link: "https://www.instagram.com/oraculosia/",
     label: "Ver no Instagram",
   },
   {
