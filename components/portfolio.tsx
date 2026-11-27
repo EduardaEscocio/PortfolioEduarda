@@ -126,20 +126,21 @@ const projects: Project[] = [
   },
   {
     name: "Redesign PicPay",
-    tags: ["App", "Redesign", "UI/UX"],
+    tags: ["Em andamento", "Redesign", "UI/UX"],
     category: "Redesign",
     description:
       "Estudo de redesign do aplicativo PicPay com foco em clareza visual, hierarquia de informações e experiência mais intuitiva.",
     detail:
       "Proposta de redesign para o aplicativo PicPay voltada a simplificar fluxos do dia a dia, aprimorar a hierarquia visual e tornar a navegação entre pagamentos, carteira e serviços mais limpa e acessível.",
     visual: "picpay",
+    image: "/picpay.png",
     mark: "PicPay\nRedesign",
     link: "#",
     label: "Ver projeto",
   },
 ]
 
-const filters = ["Todos", "Site", "App / Mobile", "Redesign", "Marketing Instagram"]
+const filters = ["Todos", "Site", "App / Mobile", "Redesign", "Marketing Instagram", "Em Andamento"]
 
 const tagStyle: Record<string, string> = {
   Site: "bg-violet-50 text-violet-700",
