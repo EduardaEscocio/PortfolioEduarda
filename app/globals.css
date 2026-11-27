@@ -1032,6 +1032,18 @@ a {
   font: italic 500 clamp(22px, 3.5vw, 39px) / 0.95 'Playfair Display', serif;
 }
 
+.art-picpay {
+  background: linear-gradient(145deg, #0b3d28, #11c76f 58%, #6ee7a8);
+  color: #ffffff;
+}
+
+.art-picpay .art-center p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(22px, 3.2vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
 .project-copy {
   display: flex;
   min-height: 194px;

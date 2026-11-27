@@ -44,7 +44,7 @@ const projects: Project[] = [
     name: "Meninas Digitais do Vale",
     tags: ["Site", "UI/UX"],
     category: "Site",
-    description:
+    description: 
       "Website institucional para o projeto de extensão universitária, conectando eventos, mentorias e comunidade.",
     detail:
       "Um espaço digital acolhedor para apresentar as iniciativas do projeto e aproximar meninas da tecnologia. A arquitetura organiza eventos, mentorias e conteúdos para que cada pessoa encontre seu próximo passo.",
@@ -134,20 +134,18 @@ const projects: Project[] = [
     secondaryLink: "https://canva.link/diretrizes-da-marca-meu-amigo-perro",
     secondaryLabel: "Manual de marca",
   },
-   {
-    name: "@meuamigoperro",
-    tags: ["Marketing Instagram"],
-    category: "Marketing Instagram",
+  {
+    name: "Redesign PicPay",
+    tags: ["App", "Redesign", "UI/UX"],
+    category: "Redesign",
     description:
-      "Campanhas visuais e identidade de posts para o projeto de bem-estar animal 'Ajude um perrito'.",
+      "Estudo de redesign do aplicativo PicPay com foco em clareza visual, hierarquia de informações e experiência mais intuitiva.",
     detail:
-      "Campanhas e identidade de posts para promover bem-estar animal e incentivar o cuidado. Uma comunicação calorosa que aproxima a causa de quem pode fazer a diferença.",
-    visual: "perro",
-    mark: "ajude um\nperrito",
-    link: "https://www.instagram.com/meuamigoperro/",
-    label: "Ver no Instagram",
-    secondaryLink: "https://canva.link/diretrizes-da-marca-meu-amigo-perro",
-    secondaryLabel: "Manual de marca",
+      "Proposta de redesign para o aplicativo PicPay voltada a simplificar fluxos do dia a dia, aprimorar a hierarquia visual e tornar a navegação entre pagamentos, carteira e serviços mais limpa e acessível.",
+    visual: "picpay",
+    mark: "PicPay\nRedesign",
+    link: "#",
+    label: "Ver projeto",
   },
 ]
 
@@ -173,15 +171,16 @@ const visualSymbols: Record<string, string> = {
   monere: "✦",
   oraculos: "◎",
   perro: "♡",
+  picpay: "✦",
 }
 
 function ProjectArtwork({ project, large = false }: { project: Project; large?: boolean }) {
-   if (project.image) {
+  if (project.image) {
     return (
       <div className={`project-art ${large ? "art-large" : ""}`}>
         <img
-          src={"/mdv.png"}
-          alt={`Capa do projeto ${Meninas Digitais do Vale}`}
+          src={project.image}
+          alt={`Capa do projeto ${project.name}`}
           className="h-full w-full object-cover"
         />
       </div>
