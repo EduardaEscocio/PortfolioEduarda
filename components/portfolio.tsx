@@ -138,6 +138,21 @@ const projects: Project[] = [
     link: "#",
     label: "Ver projeto",
   },
+  {
+    name: "HiMovie",
+    tags: ["Site", "UI/UX"],
+    category: "Site",
+    description:
+      "Aplicação web de gerenciamento de catálogo de filmes (CRUD) com busca, filtros, paginação e modais interativos.",
+    detail:
+      "Sistema completo de gestão de filmes desenvolvido em HTML, CSS e JavaScript. Conta com tela de login, listagem com filtros e ordenação, modais de criação e edição com validações, exclusão segura, notificações (toasts) e tratamento de diferentes estados de interface.",
+    visual: "himovie",
+    mark: "HiMovie",
+    link: "https://himovie-one.vercel.app/",
+    label: "Abrir projeto",
+    secondaryLink: "https://github.com/EduardaEscocio/HiMovie",
+    secondaryLabel: "Ver no GitHub",
+  },
 ]
 
 const filters = ["Todos", "Site", "App / Mobile", "Redesign", "Marketing Instagram", "Em Andamento"]
@@ -163,6 +178,7 @@ const visualSymbols: Record<string, string> = {
   oraculos: "◎",
   perro: "♡",
   picpay: "✦",
+  himovie: "✦",
 }
 
 function ProjectArtwork({ project, large = false }: { project: Project; large?: boolean }) {

@@ -1044,6 +1044,18 @@ a {
   letter-spacing: -0.02em;
 }
 
+.art-himovie {
+  background: linear-gradient(145deg, #07050a, #4a1568 55%, #c03ffb);
+  color: #ffffff;
+}
+
+.art-himovie .art-center p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(24px, 3.4vw, 38px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
 .project-copy {
   display: flex;
   min-height: 194px;
