@@ -464,7 +464,7 @@ export function Portfolio() {
             <h2>
               Aprendendo, criando
               <br />
-              <em>e evoluindo.</em>
+              e evoluindo.
             </h2>
             <p>Uma jornada entre tecnologia, pessoas e boas ideias.</p>
           </div>

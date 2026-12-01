@@ -577,6 +577,10 @@ a {
   margin-bottom: 44px;
 }
 
+.section-heading .section-eyebrow {
+  color: #211b29;
+}
+
 .section-heading h2,
 .projects-heading h2 {
   font-size: clamp(43px, 6vw, 60px);
@@ -584,7 +588,6 @@ a {
   color: #211b29;
 }
 
-.section-heading h2 em,
 .projects-heading h2 em {
   color: #7950a4;
 }
