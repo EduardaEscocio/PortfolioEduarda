@@ -496,14 +496,14 @@ export function Portfolio() {
                   <span className="timeline-dot active-dot" />
                   <p className="item-date">Out 2026 — momento</p>
                   <h4>Monere</h4>
-                  <p>UI/UX Designer e Mídias Sociais</p>
+                  <p>Estágio em UI/UX Designer e Marketing de Redes Sociais</p>
                 </article>
 
                 <article className="experience-item">
                   <span className="timeline-dot" />
                   <p className="item-date">2025</p>
                   <h4>Oráculos IA</h4>
-                  <p>Estágio em UI/UX Designer</p>
+                  <p>Estágio em UI/UX Designer e Gestão de Projetos</p>
                 </article>
 
                 <article className="experience-item">
