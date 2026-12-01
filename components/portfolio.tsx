@@ -481,7 +481,7 @@ export function Portfolio() {
                 <p className="item-date">2024 — momento</p>
                 <h4>Universidade Federal do Ceará</h4>
                 <p>Bacharelado em Engenharia de Software</p>
-                <span className="item-meta">UFC · Fortaleza, CE</span>
+                <span className="item-meta">UFC · Russas - CE</span>
               </div>
 
               <div className="career-divider" />
@@ -501,16 +501,16 @@ export function Portfolio() {
 
                 <article className="experience-item">
                   <span className="timeline-dot" />
-                  <p className="item-date">Extensão universitária</p>
-                  <h4>Meninas Digitais do Vale</h4>
-                  <p>UI/UX Designer e Líder de Mentorias</p>
+                  <p className="item-date">2025</p>
+                  <h4>Oráculos IA</h4>
+                  <p>Estágio em UI/UX Designer</p>
                 </article>
 
                 <article className="experience-item">
                   <span className="timeline-dot" />
-                  <p className="item-date">2025</p>
-                  <h4>Oráculos IA</h4>
-                  <p>Estágio em UI/UX Designer</p>
+                  <p className="item-date">Extensão universitária</p>
+                  <h4>Meninas Digitais do Vale</h4>
+                  <p>UI/UX Designer e Líder de Mentorias</p>
                 </article>
               </div>
             </div>

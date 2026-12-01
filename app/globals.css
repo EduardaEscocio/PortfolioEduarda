@@ -607,7 +607,7 @@ a {
   border: 1px solid #eeeaf1;
   border-radius: 18px;
   background: #ffffff;
-  padding: 28px 30px;
+  padding: 32px 34px;
   box-shadow: 0 12px 38px rgba(43, 25, 65, 0.035);
 }
 
@@ -618,24 +618,25 @@ a {
 .panel-title {
   display: flex;
   align-items: center;
-  gap: 11px;
+  gap: 12px;
   margin-bottom: 27px;
 }
 
 .panel-icon {
   display: grid;
-  width: 27px;
-  height: 27px;
+  width: 34px;
+  height: 34px;
   place-items: center;
-  border-radius: 8px;
+  border-radius: 9px;
   background: #f3eff8;
   color: #7950a4;
-  font-size: 9px;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .panel-title h3 {
   margin: 0;
-  font-size: 15px;
+  font-size: 20px;
   font-weight: 600;
   letter-spacing: -0.025em;
 }
@@ -643,15 +644,15 @@ a {
 .education-item,
 .experience-item {
   position: relative;
-  padding-left: 19px;
+  padding-left: 22px;
 }
 
 .timeline-dot {
   position: absolute;
-  top: 3px;
+  top: 6px;
   left: 0;
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   border: 1px solid #a78ac4;
   border-radius: 50%;
   background: #ffffff;
@@ -665,8 +666,9 @@ a {
 .item-date {
   margin: 0 0 6px;
   color: #9077a8;
-  font-size: 9px;
-  letter-spacing: 0.07em;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 
@@ -675,7 +677,7 @@ a {
 .skill-item h4 {
   margin: 0;
   color: #292330;
-  font-size: 13px;
+  font-size: 18px;
   font-weight: 600;
 }
 
@@ -683,61 +685,54 @@ a {
 .experience-item > p:not(.item-date) {
   margin: 5px 0 0;
   color: #77717d;
-  font-size: 11px;
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 .item-meta {
   display: inline-block;
   margin-top: 10px;
   color: #aaa4ad;
-  font-size: 10px;
+  font-size: 14px;
 }
 
 .career-divider {
   height: 1px;
-  margin: 26px 0 22px;
+  margin: 28px 0 24px;
   background: #f0edf2;
 }
 
 .experience-title {
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 .experience-list {
   display: grid;
-  gap: 18px;
-}
-
-.experience-item h4 {
-  font-size: 12px;
-}
-
-.experience-item > p:not(.item-date) {
-  font-size: 10px;
+  gap: 22px;
 }
 
 .skill-list {
   display: grid;
-  gap: 22px;
+  gap: 26px;
 }
 
 .skill-item {
   display: grid;
-  grid-template-columns: 27px 1fr;
-  gap: 12px;
+  grid-template-columns: 34px 1fr;
+  gap: 14px;
 }
 
 .skill-number {
   color: #ac91c5;
-  font: italic 16px 'Playfair Display', serif;
+  font: italic 22px 'Playfair Display', serif;
 }
 
 .skill-item p {
-  max-width: 430px;
-  margin: 6px 0 10px;
+  max-width: none;
+  margin: 6px 0 12px;
   color: #77717d;
-  font-size: 10px;
-  line-height: 1.7;
+  font-size: 16px;
+  line-height: 1.65;
 }
 
 .skill-line {
@@ -754,16 +749,16 @@ a {
 .skill-tools {
   display: flex;
   flex-wrap: wrap;
-  gap: 7px;
-  margin: 27px 0 0 39px;
+  gap: 8px;
+  margin: 28px 0 0 48px;
 }
 
 .skill-tools span {
   border: 1px solid #eeeaf1;
   border-radius: 99px;
-  padding: 6px 9px;
+  padding: 6px 13px;
   color: #817b87;
-  font-size: 9px;
+  font-size: 14px;
 }
 
 /* ==========================================================================
@@ -1407,6 +1402,10 @@ a {
   .career-panel,
   .skills-panel {
     padding: 23px 20px;
+  }
+
+  .skill-tools {
+    margin-left: 0;
   }
 
   /* Projetos mobile */
