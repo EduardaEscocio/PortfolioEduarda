@@ -658,7 +658,7 @@ export function Portfolio() {
                 <span className="brand-mark">E.</span>
                 <span>Eduarda Escócio</span>
               </a>
-              <span>Feito com intenção e um pouquinho de café.</span>
+              <span></span>
               <span>© 2026 Eduarda Escócio</span>
             </div>
           </div>
