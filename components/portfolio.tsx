@@ -584,7 +584,7 @@ export function Portfolio() {
                 <h2>
                   Meus <em>Projetos</em>
                 </h2>
-                <p>Aqui estão alguns dos projetos em que trabalhei.</p>
+                <p>Aqui estão alguns dos projetos em que trabalhei. Me dividindo entre minhas duas personalidades, a de Product Designer e a de Social Mídia</p>
               </div>
 
               <a className="all-projects-note" href="#contato">
