@@ -135,8 +135,8 @@ const projects: Project[] = [
     visual: "picpay",
     image: "/picpay.jpg",
     mark: "PicPay\nRedesign",
-    link: "#",
-    label: "Ver projeto",
+    link: "https://drive.google.com/file/d/18u2dvpyWY9rL_4xyktq_OvFUYzpBdBIW/view?usp=sharing",
+    label: "Ver case de estudo",
   },
   {
     name: "HiMovie",
