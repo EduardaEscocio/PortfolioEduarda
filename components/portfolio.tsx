@@ -24,6 +24,7 @@ type Project = {
   label: string
   secondaryLink?: string
   secondaryLabel?: string
+  extraLinks?: { href: string; label: string }[]
 }
 
 const projects: Project[] = [
@@ -150,8 +151,15 @@ const projects: Project[] = [
     mark: "HiMovie",
     link: "https://himovie-one.vercel.app/",
     label: "Abrir projeto",
-    secondaryLink: "https://github.com/EduardaEscocio/HiMovie",
-    secondaryLabel: "Ver no GitHub",
+    secondaryLink:
+      "https://drive.google.com/file/d/152tGFnRf7-AujBBCkEN0oIAhnvB40YQQ/view?usp=sharing",
+    secondaryLabel: "Ver case de estudo",
+    extraLinks: [
+      {
+        href: "https://github.com/EduardaEscocio/HiMovie",
+        label: "Ver no GitHub",
+      },
+    ],
   },
 ]
 
@@ -716,6 +724,18 @@ export function Portfolio() {
                       {selected.secondaryLabel} <ArrowUpRight className="size-4" />
                     </a>
                   )}
+
+                  {selected.extraLinks?.map((item) => (
+                    <a
+                      key={item.href}
+                      href={item.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full border border-[#462b75]/25 bg-[#f8f7fc] px-4 py-[11px] text-[11px] font-medium text-[#462b75] transition-colors hover:bg-[#f2eff8]"
+                    >
+                      {item.label} <ArrowUpRight className="size-4" />
+                    </a>
+                  ))}
                 </div>
               </div>
             </>
